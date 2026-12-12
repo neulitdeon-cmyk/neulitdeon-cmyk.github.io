@@ -1,0 +1,17 @@
+:root { --ink:#1d1a16; --muted:#6b645b; --bg:#faf7f2; --accent:#c8862a; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 16px/1.75 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+header { margin-bottom: 40px; }
+.brand { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+.brand span { color: var(--accent); }
+nav { margin-top: 8px; font-size: 14px; }
+nav a { color: var(--muted); margin-right: 16px; text-decoration: none; }
+nav a:hover { color: var(--ink); text-decoration: underline; }
+h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; margin: 32px 0 8px; }
+p, li { color: #36312b; }
+.meta { color: var(--muted); font-size: 14px; }
+.en { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e6dfd4; }
+footer { margin-top: 56px; color: var(--muted); font-size: 13px; }
