@@ -15,3 +15,6 @@ p, li { color: #36312b; }
 .meta { color: var(--muted); font-size: 14px; }
 .en { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e6dfd4; }
 footer { margin-top: 56px; color: var(--muted); font-size: 13px; }
+
+.yt { margin-top: 40px; padding: 20px 24px; border: 1px solid #e5e5e5; border-left: 4px solid #ff0033; border-radius: 10px; }
+.yt h2 { margin-top: 0; }
